@@ -10,6 +10,6 @@ Per the assignment document, "the data file contains 1797 instances from 43 writ
 
 --------------------------------
 ## How to execute:
-* Clone this repo from GitHub using `git clone (repo link here)`
-* `cd` into the repo on your machine (`cd (repo name here)`)
+* Clone this repo from GitHub using `git clone https://github.com/emirick72/CS-580_Learning_Agents_Asst.git`
+* `cd` into the repo on your machine (`cd CS-580_Learning_Agents_Asst`)
 * Command to run the program: `TBD`
