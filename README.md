@@ -12,4 +12,5 @@ Per the assignment document, "the data file contains 1797 instances from 43 writ
 ## How to execute:
 * Clone this repo from GitHub using `git clone https://github.com/emirick72/CS-580_Learning_Agents_Asst.git`
 * `cd` into the repo on your machine (`cd CS-580_Learning_Agents_Asst`)
-* Command to run the program: `TBD`
+* Command to process the raw data into `inputs.csv` and `targets.csv`: `python src/encode.py`
+* Command to train the neural network with 10, 100, and 500 hidden nodes: `python src/train.py`
